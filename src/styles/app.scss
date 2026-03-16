@@ -1,0 +1,32 @@
+@use "./reset";
+
+@font-face {
+  font-family: "Google Sans Flex";
+  src: url("/fonts/GoogleSansFlex.woff2") format("woff2-variations");
+  font-weight: 100 1000; /* Flex 폰트의 가변 두께 설정 */
+  font-stretch: 25% 151%;
+  font-style: normal;
+}
+
+:root {
+  /* 전체 요소에 적용 */
+  font-family:
+    "Google Sans Flex",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
